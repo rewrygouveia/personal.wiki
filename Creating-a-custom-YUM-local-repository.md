@@ -6,10 +6,10 @@
 
 <pre># createrepo --database /media/cdrom</pre>
 
-<pre><code># cat >> /etc/yum.repos.d/local.repo <<EOF
+<code><pre># cat >> /etc/yum.repos.d/local.repo <<EOF
 [customrepo]
 name=Custom Repository
 baseurl=file:///media/cdrom/
 enabled=1
 gpgcheck=0
-EOF</code></pre>
+EOF</pre></code>
