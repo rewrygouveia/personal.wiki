@@ -5,10 +5,11 @@
 <pre># mount /dev/cdrom /media/cdrom</pre>
 
 <pre># createrepo --database /media/cdrom</pre>
-<code><pre># cat >> /etc/yum.repos.d/local.repo <<EOF
+
+<pre><code># cat >> /etc/yum.repos.d/local.repo <<EOF
 [customrepo]
 name=Custom Repository
 baseurl=file:///media/cdrom/
 enabled=1
 gpgcheck=0
-EOF</pre></code>
+EOF</code></pre>
