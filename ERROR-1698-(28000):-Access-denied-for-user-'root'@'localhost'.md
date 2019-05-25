@@ -1,4 +1,4 @@
-<pre># sudo mysql -h localhost -u root -p'<senha>'</pre>
+<pre># sudo mysql -h localhost -u root -p</pre>
 
 <pre>mysql> use mysql</pre>
 
